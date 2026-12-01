@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+CRN_MSP_500_*.csv
+CRN_MSP_500_*.xlsx
+MSP_*.xlsx
+msp-data.json
+.DS_Store
